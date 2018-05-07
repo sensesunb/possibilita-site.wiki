@@ -12,6 +12,6 @@ Para poder administrar os projetos, entre no endereço http://www.possibilita.bm
 
 Falando nisso, note que não há um botão para criar um novo projeto; isto pode ser feito digitando o seguinte endereço: http://www.possibilita.bmd.br/projects/new.
 
-![Página de edição de projetos] (https://raw.githubusercontent.com/sensesunb/possibilita-site/master/app/assets/images/preview/new.png)
+![Página de edição de projetos](https://raw.githubusercontent.com/sensesunb/possibilita-site/master/app/assets/images/preview/new.png)
 
 Nesta página, pode-se dar o nome e digitar o conteúdo do projeto. O campo de conteúdo pode ser editado utilizando Markdown. Desta forma, pode-se tornar o projeto mais rico, contando com links, imagens e tudo que a linguagem Markdown permitir. Para concluir o processo, clique no botão "Salvar projeto abaixo".
