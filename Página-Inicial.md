@@ -1,0 +1,1 @@
+Bem vindo à Wiki do projeto do site do Possibilita! Aqui, vamos procurar manter toda a documentação sobre como utilizar o site, tanto do ponto de vista dos desenvolvedores quanto dos escritores  dos tutoriais. Quaisquer sugestões; reclamações; ou elogios, por favor contatar @ishiikurisu.
