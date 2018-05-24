@@ -1,0 +1,1 @@
+Uma das melhores formas de se utilizar aplicações Ruby on Rails que necessariamente precisam de um banco de dados próprio é por meio do [Heroku](https://www.heroku.com/).
